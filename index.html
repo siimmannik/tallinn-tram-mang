@@ -6,13 +6,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#071324">
 <meta name="description" content="Take the controls of Tallinn’s T3 tram in this 3D browser game. Can you stay on schedule across all 11 stops?">
-<link rel="canonical" href="https://tallinn-tram-t3.dependablewatermelon8.chatgpt.site/">
+<link rel="canonical" href="https://siimmannik.github.io/tallinn-tram-mang/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tallinn Tram">
-<meta property="og:url" content="https://tallinn-tram-t3.dependablewatermelon8.chatgpt.site/">
+<meta property="og:url" content="https://siimmannik.github.io/tallinn-tram-mang/">
 <meta property="og:title" content="Tallinn Tram · Drive the T3 from Tondi to Kadriorg">
 <meta property="og:description" content="Take the controls of Tallinn’s T3 tram in this 3D browser game. Can you stay on schedule across all 11 stops?">
-<meta property="og:image" content="https://tallinn-tram-t3.dependablewatermelon8.chatgpt.site/tallinn-tram-t3-sunset.jpg">
+<meta property="og:image" content="https://siimmannik.github.io/tallinn-tram-mang/tallinn-tram-t3-sunset.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,21 +20,21 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tallinn Tram · Drive the T3 from Tondi to Kadriorg">
 <meta name="twitter:description" content="Take the controls of Tallinn’s T3 tram in this 3D browser game. Can you stay on schedule across all 11 stops?">
-<meta name="twitter:image" content="https://tallinn-tram-t3.dependablewatermelon8.chatgpt.site/tallinn-tram-t3-sunset.jpg">
+<meta name="twitter:image" content="https://siimmannik.github.io/tallinn-tram-mang/tallinn-tram-t3-sunset.jpg">
 <meta name="twitter:image:alt" content="Tallinn Tram game artwork with a red and white T3 tram passing Old Town towers at sunset. Tondi to Kadriorg.">
 <link rel="preload" href="tallinn.webp" as="image">
 <link rel="preload" href="normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="main.css?v=669d41739b">
 </head>
 <body>
 <main>
 <div id="world"></div>
 <section id="menu">
-  <div id="crew"><button id="tailor" class="glass"><img alt="" id="face"><span>My driver</span></button><button id="chooseMode" class="glass"><small>SHIFT MODE</small><span id="modeName"></span></button><button class="glass" id="career">Career & scores</button><button class="glass" id="language" translate="no">ET</button></div>
+  <div id="crew"><button id="chooseMode" class="glass"><small>SHIFT MODE</small><span id="modeName"></span></button><button class="glass" id="career">Career & scores</button><button class="glass" id="language" translate="no">ET</button></div>
   <div id="title">
     <div class="kicker"><i></i>ESTONIA</div>
     <h1 aria-label="Tallinn Tram"><span>TALLINN</span><span>TRAM</span></h1>
-    <div class="lineName"><strong class="lineBadge">T3</strong><span id="origin">Tondi</span><i data-icon="link"></i>Kadriorg</div>
+    <div class="lineName"><strong class="lineBadge">T3</strong><span id="origin">Tondi</span><i data-icon="link"></i><span id="destination">Kadriorg</span><button class="glass" id="direction" title="Change direction" aria-label="Change direction">⇄</button></div>
     <div class="startRow"><button id="start" class="primary"><i data-icon="play"></i>Start shift</button><button id="help" class="glass"><i data-icon="book"></i>How to play</button></div>
   </div>
   <div id="menuFoot">
@@ -66,6 +66,7 @@
   <div id="points"><div class="hud" id="scoreBox"><strong id="score">0</strong> PTS</div><button class="hud" id="climate"></button><div id="ledger"></div></div>
   <div id="light" class="hud" hidden><b></b><span></span></div>
   <div id="heckle" hidden><strong></strong><small></small></div>
+  <div id="mic" class="hud" hidden role="group" aria-label="Microphone"><b>Speak to the passengers</b><div></div></div>
   <div id="wreck" class="hud" hidden><b></b><button id="recover" class="primary"></button></div>
   <div id="notices"><div id="notice"></div><div id="bonus"></div></div>
   <div id="bottom">
@@ -99,6 +100,14 @@
       <div id="centre">
         <div id="advice" class="hud"></div>
         <div id="actions" class="plate">
+          <div id="turnout" class="plate" role="group" aria-label="Points switch">
+            <b>Points</b>
+            <i class="led" id="ledLeft"></i>
+            <div id="knob" title="Turn the points switch (Q · E)"><span class="mark l">↖</span><span class="mark r">↗</span><div class="cap"></div></div>
+            <i class="led" id="ledRight"></i>
+            <div class="routes"><span id="toLeft"></span><span id="toRight"></span></div>
+          </div>
+          <button id="talk" title="Microphone (T)" aria-label="Microphone"><i data-icon="mic"></i><span>Speak</span></button>
           <button id="horn" title="Bell (H)"><i data-icon="horn"></i><span>Bell</span></button>
           <button id="doors" title="Open doors (Space)" aria-label="Open doors"><i data-icon="openDoor"></i><span>Open</span></button>
           <button id="shut" title="Close doors (Space)" aria-label="Close doors"><i data-icon="closeDoor"></i><span>Close</span></button>
@@ -129,5 +138,5 @@
 <div id="loading" hidden><div class="lineBadge">T3</div><strong>Preparing the tram…</strong></div>
 <dialog id="modal"></dialog>
 </main>
-<script src="game.js"></script>
+<script src="game.js?v=4f99f69cbc"></script>
 </body></html>
