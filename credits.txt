@@ -1,0 +1,128 @@
+Tallinn Tram  ·  T3 Tondi to Kadriorg
+
+3D buildings with textures
+Tekstuuriga hooned LOD2 Tallinn and Tekstuuriga hooned LOD3 Tallinn
+Tallinna Strateegiakeskus 2025 / City of Tallinn, in collaboration with Hexagon.
+Maa- ja Ruumiamet (Estonian Land and Spatial Development Board).
+Extracted 12 December 2026 from the MaRu 3D map.
+https://www.arcgis.com/home/item.html?id=d9e6a370492f4f99bd431b8f6e77f612
+https://www.arcgis.com/home/item.html?id=a62c419c3dfc42f287a1eb5a46fdc791
+Converted from I3S into local building meshes and texture atlases. Façades
+near the tram use higher resolution imagery. Window estimates in
+street/glazing.json were derived from rectified façade photos. Frames,
+glazing and sills are simulated.
+
+Elevation data
+Maa- ja Ruumiamet (Republic of Estonia Land and Spatial Development Board).
+1 metre DTM, sheet 63843. 1 metre DSM, sheets 586541, 586542 and 587542.
+Extracted 12 December 2026.
+https://geoportaal.maaruum.ee/eng/spatial-data/elevation-data/download-elevation-data-p664.html
+Open data licence for the elevation data
+https://geoportaal.maaruum.ee/opendata-licence
+Track heights are estimated every metre from the mapped track alignment,
+with filtered surface heights on the viaduct and around the Tondi loop.
+The 4 m terrain grid beside the route blends into a 20 m background.
+Heights have been smoothed and adjusted for the simulated track bed.
+These heights approximate the rail surface.
+
+Streets, tram tracks, stops, parks, shop names, footpaths and background buildings
+© OpenStreetMap contributors. Estonia extract, 11 December 2026, via Geofabrik.
+https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/europe/estonia.html
+The derived databases map.json, tracks.json, streets.json, street/locations.json
+and street/lanes.json are available under
+the Open Database License 1.0 at https://opendatacommons.org/licenses/odbl/1-0/
+Use Route map to download them.
+
+This is an independent simulation. The agencies and data providers do not
+endorse the game. Platform furniture, street traffic, timing and some distant
+or unmapped buildings are artistic interpretations. Shop names and paths are
+based on map data. Shop signs and displays are artistic interpretations.
+
+People and vehicles
+Mint, CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+https://mint.gg/free-3d-models
+Adapted, rescaled, simplified and packed into two detail levels with shared
+textures. The game adds skeletal animation for waiting, walking and boarding.
+https://mint.gg/free-3d-models/man-in-winter-coat
+https://mint.gg/free-3d-models/korean-woman-in-casual-clothes
+https://mint.gg/free-3d-models/young-man-in-leather-jacket
+https://mint.gg/free-3d-models/woman-in-raincoat
+https://mint.gg/free-3d-models/middle-aged-man
+https://mint.gg/free-3d-models/woman-with-shopping-bags
+https://mint.gg/free-3d-models/man-in-raincoat
+https://mint.gg/free-3d-models/realistic-young-woman-in-hoodie
+https://mint.gg/free-3d-models/woman-in-winter-coat
+https://mint.gg/free-3d-models/realistic-young-man-in-hoodie
+https://mint.gg/free-3d-models/realistic-middle-aged-woman
+https://mint.gg/free-3d-models/korean-man-in-casual-clothes
+https://mint.gg/free-3d-models/japanese-woman-in-casual-clothes
+https://mint.gg/free-3d-models/woman-in-casual-clothes
+https://mint.gg/free-3d-models/realistic-young-woman
+https://mint.gg/free-3d-models/gray-station-wagon
+https://mint.gg/free-3d-models/burgundy-hatchback-car
+https://mint.gg/free-3d-models/black-sedan-car
+https://mint.gg/free-3d-models/blue-crossover-suv
+https://mint.gg/free-3d-models/beige-sedan-car
+https://mint.gg/free-3d-models/electric-delivery-van
+
+Panorama and ground materials
+Poly Haven, CC0 1.0  https://polyhaven.com/license
+Adapted and compressed for use in the game.
+Evening Road 01 (Pure Sky) by Jarod Guest, Sergej Majboroda  https://polyhaven.com/a/evening_road_01_puresky
+Rectangular Paving by Dimitrios Savva  https://polyhaven.com/a/rectangular_paving
+Asphalt 02 by Rob Tuytel  https://polyhaven.com/a/asphalt_02
+Asphalt 06 by Jan Martens  https://polyhaven.com/a/asphalt_06
+Leafy Grass by Charlotte Baglioni  https://polyhaven.com/a/leafy_grass
+Bark Brown 01 by Rob Tuytel  https://polyhaven.com/a/bark_brown_01
+Concrete Floor 02 by Rob Tuytel  https://polyhaven.com/a/concrete_floor_02
+
+Visual references for the platforms and vehicle, viewed for design only
+https://commons.wikimedia.org/wiki/File:Tram_515_at_Hobujaama_Tram_Stop_in_Tallinn_6_May_2018.jpg
+https://s.err.ee/photo/crop/2026/01/20/3160163hce46t2.jpg
+https://s.err.ee/photo/crop/2024/12/27/2673313hea06t2.jpg
+
+Kadriorg house details
+Selected walls on the last stretch are reconstructed over obstructed aerial
+imagery using the original city building planes. Timber colours, windows,
+doors and masonry are artistic interpretations.
+Street-level reference for A. Weizenbergi 14 and adjacent houses
+https://www.city24.ee/en/real-estate/apartments-for-sale/tallinn-kadriorg-a-weizenbergi-tn/2083540
+
+
+Stop announcements and fictional passenger reactions
+Most speech was synthesised for this game with Piper. No recordings of actual tram announcements.
+Estonian names and announcements use et_EE-news-medium, Mari.
+Speech Corpus of Estonian News Sentences, University of Tartu, Institute of Computer Science.
+Liisa Rätsep, Liisi Piits, Hille Pajupuu, Indrek Hein and Mark Fišel. CC BY.
+https://huggingface.co/rhasspy/piper-voices/tree/main/et/et_EE/news/medium
+https://metashare.ut.ee/repository/browse/speech-corpus-of-estonian-news-sentences/37b7c5d6a0d411eebb4773db10791bcfb0c0cf788d2d4030bfaf2f2e6e55dd8d/
+The first Estonian door protest, pneumatic closing sound, crowd screams and
+all English and Estonian speed and derailment reactions were generated with ElevenLabs.
+The crowd recordings were layered, pitch adjusted and mixed under the spoken lines.
+The other Estonian passenger reactions use Albert, Kalev and Vesta.
+English announcements and the remaining English reactions use en_GB-alba-medium. University of Edinburgh,
+Alba speech corpus, CC BY 4.0. Audio was sequenced, filtered and compressed.
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alba/medium
+https://datashare.ed.ac.uk/handle/10283/3270
+https://creativecommons.org/licenses/by/4.0/
+
+Original game
+Tallinn Tram by krattus, https://github.com/krattus/tallinn-tram
+This version continues that work with the author's agreement.
+
+Sound recordings
+Cut, levelled and converted from Creative Commons 0 recordings on Freesound.
+Ride: AMB-TramRide, Põhja puiestee to Hobujaama, Tallinn, 4 April 2026, by soundandmelodies. https://freesound.org/s/850381/
+Bell: tram bell by AmazingRolo. https://freesound.org/s/448366/
+Door signal: Tram idle with door signal sound 2 by chiliwau. https://freesound.org/s/772492/
+Stop request: Bus stop button by Aleksanterisuuri. https://freesound.org/s/674352/
+Rain and wipers: Windscreen Wipers in the Rain Loop (3) by OwlStorm. https://freesound.org/s/541292/
+Thunder: Thunderstorm Tallinn by zavoronok. https://freesound.org/s/349489/
+
+Driver and story characters
+Microsoft Rocketbox avatar library, MIT licence, Copyright (c) 2020 Microsoft.
+https://github.com/microsoft/Microsoft-Rocketbox
+Pilot_Male_01, Business_Female_02, Male_Adult_05, Female_Adult_12, Male_Adult_03
+and Security_Male_01, converted to glTF with reduced textures and added poses.
+The licence text is in cast/LICENSE-Rocketbox.md.
