@@ -601,3 +601,5 @@ input[type=checkbox]{width:21px;height:21px;accent-color:var(--lime)}
 @media(max-width:600px){#mic button{font-size:13px;padding:6px 9px}#mic kbd{display:none}#actions button span{font-size:8.5px}}
 #mic button{white-space:normal;min-width:0;line-height:1.2}
 @media(max-width:600px) and (orientation:portrait){#mic{top:174px;padding:10px 12px}#mic div{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}#mic button{font-size:12.5px;padding:5px 9px;min-height:42px}#actions{padding-left:2px;padding-right:2px;gap:0}}
+#version{margin:18px 0 0 .2em;font-size:14px;line-height:1.5;color:#dbe5ee}#version strong,#version span{display:block}#version strong{color:#fff}
+@media(max-height:690px){#version{margin-top:10px;font-size:12px}}
